@@ -1,0 +1,14 @@
+body {
+  background: linear-gradient(to right, #ff9966, #ff5e62);
+  color: white;
+  min-height: 100vh;
+}
+
+input {
+  text-align: center;
+  font-size: 18px;
+}
+
+h1 {
+  font-weight: bold;
+}
